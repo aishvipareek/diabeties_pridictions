@@ -1,7 +1,6 @@
 streamlit
-scikit-learn
+numpy
 pandas
-xgboost
-matplotlib
-shap
+scikit-learn==YOUR_SKLEARN_VERSION
+joblib
 plotly
