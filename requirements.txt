@@ -1,6 +1,5 @@
 streamlit
-numpy
 pandas
-scikit-learn==YOUR_SKLEARN_VERSION
-joblib
-plotly
+numpy==2.1.3
+scikit-learn==1.6.1
+joblib==1.4.2
